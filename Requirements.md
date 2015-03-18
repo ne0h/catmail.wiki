@@ -1,8 +1,6 @@
 * Instant messaging
 * Multidevice
 * History
-New name for the project???
-
 * Multiplatform (Linux, OSX, Windows, iOS, Android,...)
 * Accessible
 * End-to-end encryption
