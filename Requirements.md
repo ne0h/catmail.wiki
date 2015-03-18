@@ -1,15 +1,19 @@
 * Instant messaging
 * Multidevice
 * History
+New name for the project???
+
 * Multiplatform (Linux, OSX, Windows, iOS, Android,...)
 * Accessible
 * End-to-end encryption
-** Transparent Key management and syncronisation
+* Transparent Key management and syncronisation
 * Downward compatible to xmpp servers (?)
-** Transmit messages between xmpp and xmpp2 server
+* Transmit messages between xmpp and xmpp2 server
 * File transfer (pictures,...)
 * Federation
 * DynDNS compatibility
+* Spontanous multiuser chats without limited count of users
+
 
 ## Clients
 
