@@ -4,7 +4,7 @@
 * Multiplatform (Linux, OSX, Windows, iOS, Android,...)
 * Accessible
 * End-to-end encryption
-* Downward compatible to xmpp server (?)
+* Downward compatible to xmpp servers (?)
 * File transfer (pictures,...)
 
 ## Clients
