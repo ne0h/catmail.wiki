@@ -1,6 +1,6 @@
 * Instant messaging
 * Multidevice
-* History
+* Synchronized server based history (synchronization between all clients)
 * Multiplatform (Linux, OSX, Windows, iOS, Android,...)
 * Accessible
 * End-to-end encryption
