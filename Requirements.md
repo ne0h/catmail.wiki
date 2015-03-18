@@ -11,6 +11,7 @@
 * Federation
 * DynDNS compatibility
 * Spontanous multiuser chats without limited count of users
+* Syncronise notifications between clients
 
 
 ## Clients
