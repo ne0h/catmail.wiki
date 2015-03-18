@@ -10,6 +10,7 @@
 ## Clients
 
 * Native mobile clients
+* Independent client library
 * Pidgin plugin
 * Standalone desktop client (?)
 * Web client (?)
