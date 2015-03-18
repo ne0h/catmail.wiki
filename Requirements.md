@@ -1,12 +1,15 @@
 * Instant messaging
 * Multidevice
 * History
-* Multiplatform (Linux, OSX, Windows, iOS, Android, etc...)
+* Multiplatform (Linux, OSX, Windows, iOS, Android,...)
 * Accessible
 * End-to-end encryption
 * Downward compatible to xmpp server (?)
+* File transfer (pictures,...)
 
 ## Clients
 
 * Native mobile clients
 * Pidgin plugin
+* Standalone desktop client (?)
+* Web client (?)
