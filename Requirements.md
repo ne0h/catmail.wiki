@@ -21,3 +21,4 @@
 * Pidgin plugin
 * Standalone desktop client (?)
 * Web client (?)
+* Smartphone: Sync contact list with smartphone address list (?)
