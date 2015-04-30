@@ -1,17 +1,17 @@
 * Instant messaging
-* Multidevice
+* Multi device
 * Synchronized server based history (synchronization between all clients)
-* Multiplatform (Linux, OSX, Windows, iOS, Android,...)
+* Multi platform (Linux, OSX, Windows, iOS, Android,...)
 * Accessible
 * End-to-end encryption
-* Transparent Key management and syncronisation
-* Downward compatible to xmpp servers (?)
-* Transmit messages between xmpp and xmpp2 server
-* File transfer (pictures,...)
+* Transparent key management and syncronisation
+* Backward compatible to xmpp servers (?)
+* Transmit messages between xmpp and xmpp2 servers
+* File transfer (pictures, ...)
 * Federation
 * DynDNS compatibility
-* Spontanous multiuser chats without limited count of users
-* Syncronise notifications between clients
+* Spontaneous multiuser chats unlimited user count
+* Syncronize notifications between clients
 
 
 ## Clients
@@ -21,4 +21,4 @@
 * Pidgin plugin
 * Standalone desktop client (?)
 * Web client (?)
-* Smartphone: Sync contact list with smartphone address list (?)
+* Smartphone: sync contact list with smartphone contact list (?)
