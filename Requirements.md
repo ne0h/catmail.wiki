@@ -1,3 +1,5 @@
+**This document has been moved to https://docs.google.com/document/d/1f-5ZoMgbtwdjP1W1VU1WXF2LajJx3pyL7usv7JdGnRM/edit?usp=sharing - ask e.g. mgottschlag for write access.**
+
 * Instant messaging
 * Multi device
 * Synchronized server based history (synchronization between all clients)
